@@ -2,9 +2,10 @@
 
 If you're starting out with Slate, you'll probably want to read these articles:
 
-* [Installing Slate](wiki/Installing-Slate)
-* [How to Edit Slate Markdown files](wiki/Markdown-Syntax)
-* [Publishing with Slate](wiki/Deploying-Slate) — Either to Github Pages, or your own server.
+* [Install Slate](wiki/Installing-Slate)
+* [Learn Slate Markdown files](wiki/Markdown-Syntax)
+* [Create Content](wiki/Creating-Content)
+* [Publish with Slate](wiki/Deploying-Slate) — Either to Github Pages, or your own server.
 
 ### The Table of Contents
 
