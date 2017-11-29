@@ -15,7 +15,7 @@ You're going to need:
  6. Create your site's main page, `source/index.md`, and add some markdown content to it. When you save changes to the file, the test server updates the web content on your test server! Whoa! That was fast!
  7. To see your new content, visit <http://localhost:4567>. 
 
-Note: If you visit the test server home page before you've created `index.md`, it displays "File Missing. /"
+Note: If you visit the test server home page before you've created `index.md`, it displays "File Not Found. /"
 
 ### What Now?
 
